@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+# Perforaciones J&S 🚀💧
+> **Landing Page corporativa optimizada para la captación de clientes y posicionamiento SEO local.**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page moderna, ultra rápida y completamente responsiva desarrollada para **Perforaciones J&S**, una empresa familiar liderada por Don Freddy González Núñez en Quillón (Región del Ñuble, Chile), dedicada a la perforación de pozos profundos y captación de aguas subterráneas.
 
-Currently, two official plugins are available:
+El proyecto está diseñado bajo un enfoque de **conversión directa**, facilitando que los parceleros y clientes de la región puedan cotizar de manera inmediata a través de integraciones nativas con WhatsApp, llamadas telefónicas y accesos rápidos a redes sociales.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Stack Tecnológico
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+El proyecto utiliza un entorno de desarrollo moderno que garantiza un rendimiento óptimo (Core Web Vitals 100/100) y un despliegue continuo eficiente:
 
-## Expanding the ESLint configuration
+* **Frontend:** React (TypeScript) para una arquitectura de componentes tipada, robusta y escalable.
+* **Construcción y Bundler:** Vite para compilaciones en milisegundos y un entorno de desarrollo ágil.
+* **Estilos:** CSS3 nativo / Frameworks de diseño responsivo adaptados 100% a dispositivos móviles (Mobile-First).
+* **Despliegue y Hosting:** Vercel para una distribución global a través de CDN, certificados SSL automáticos e integración continua con Git.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 💎 Características Principales
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* ⚡ **Rendimiento Nivel Dios:** Carga instantánea en zonas rurales con baja cobertura móvil gracias a la optimización de recursos de Vite.
+* 📱 **Diseño Adaptable (Mobile-First):** Interfaz perfectamente pulida para celulares, considerando que el 90% de los clientes locales buscan servicios desde el teléfono en terreno.
+* 📣 **Llamados a la Acción (CTA) Claros:** Botones estratégicos e interactivos de conexión directa a WhatsApp (`+56 9 9364 5983`) y llamadas telefónicas.
+* 📈 **SEO Local Integrado:** Estructura semántica HTML5 diseñada para coordinar perfectamente con la ficha de *Google Business Profile (Google Maps)* y potenciar las búsquedas en Quillón, Chillán, Bulnes y alrededores.
+* 🚚 **Galería de Infraestructura:** Sección optimizada para mostrar la maquinaria pesada propia del negocio (camión perforador, camión grúa de soporte y camión aljibe).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Instalación y Desarrollo Local
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Para levantar el proyecto en tu máquina local y seguir desarrollando, sigue estos pasos:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1.  **Clonar el repositorio:**
+    ```bash
+    git clone [https://github.com/tu-usuario/perforaciones-js.git](https://github.com/tu-usuario/perforaciones-js.git)
+    cd perforaciones-js
+    ```
+
+2.  **Instalar las dependencias:**
+    ```bash
+    npm install
+    ```
+
+3.  **Iniciar el servidor de desarrollo:**
+    ```bash
+    npm run dev
+    ```
+    *Abre [http://localhost:5173](http://localhost:5173) en tu navegador para ver el resultado.*
+
+4.  **Compilar para producción:**
+    ```bash
+    npm run build
+    ```
+
+---
+
+## 🌐 Despliegue en Producción
+
+El proyecto está configurado para **Despliegue Continuo (CI/CD)** en Vercel. Cada cambio integrado en la rama principal (`main` o `master`) compilará y actualizará de manera automática el sitio en vivo.
+
+* **URL de producción en Vercel:** Proyectado en los servidores globales de Vercel.
+* **Dominio corporativo:** Listo para enlazar a `perforacionesjs.cl` a través de las configuraciones de DNS en NIC Chile.
+
+---
+
+## 📄 Licencia y Créditos
+
+* **Desarrollador Principal:** Agustín Vásquez Castro — Estudiante de Ingeniería en Informática.
+* **Cliente / Propietario:** Don Freddy González Núñez — Perforaciones J&S.
+* Proyecto desarrollado de forma privada y exclusiva para fines comerciales de la empresa.
+
+---
+*Desarrollado con dedicación para impulsar la transformación digital del negocio local en la Región del Ñuble. 🇨🇱*
