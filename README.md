@@ -22,7 +22,7 @@ El proyecto utiliza un entorno de desarrollo moderno que garantiza un rendimient
 
 * ⚡ **Rendimiento Nivel Dios:** Carga instantánea en zonas rurales con baja cobertura móvil gracias a la optimización de recursos de Vite.
 * 📱 **Diseño Adaptable (Mobile-First):** Interfaz perfectamente pulida para celulares, considerando que el 90% de los clientes locales buscan servicios desde el teléfono en terreno.
-* 📣 **Llamados a la Acción (CTA) Claros:** Botones estratégicos e interactivos de conexión directa a WhatsApp (`+56 9 9364 5983`) y llamadas telefónicas.
+* 📣 **Llamados a la Acción (CTA) Claros:** Botones estratégicos e interactivos de conexión directa a WhatsApp (`+56 9 xxx xxx`) y llamadas telefónicas.
 * 📈 **SEO Local Integrado:** Estructura semántica HTML5 diseñada para coordinar perfectamente con la ficha de *Google Business Profile (Google Maps)* y potenciar las búsquedas en Quillón, Chillán, Bulnes y alrededores.
 * 🚚 **Galería de Infraestructura:** Sección optimizada para mostrar la maquinaria pesada propia del negocio (camión perforador, camión grúa de soporte y camión aljibe).
 
